@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Black Friday Deal Check — 28 real deals, every price verified</title>
+  <meta name="description" content="A Black Friday and Cyber Monday deal finder with real prices checked on the store page on 28 November 2026 — and an honest verdict on whether each deal is really a deal.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffb020'/%3E%3Ctext x='16' y='23' font-size='19' font-family='Arial,sans-serif' font-weight='bold' text-anchor='middle' fill='%2316130a'%3E%25%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <p class="kicker">Black Friday 2026 &middot; Cyber Monday &middot; Prices checked 28 Nov 2026</p>
+    <h1>Black Friday Deal Check</h1>
+    <p class="subtitle">28 real deals from Amazon, Best Buy, Walmart, Target, Dell and Crutchfield.
+      Every price was read on the store page itself — and every deal carries an honest
+      verdict: is this actually a deal, or just a sale sticker?</p>
+    <p class="stats" id="stats">28 deals &middot; 6 categories &middot; 6 stores &middot; all prices checked 28 Nov 2026</p>
+  </header>
+
+  <section class="controls" aria-label="Find a deal">
+    <label class="search">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product or store — try “oled”, “airpods”, “laptop”…" autocomplete="off">
+    </label>
+    <div class="chips" id="category-chips" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store-filter">
+          <option value="">All stores</option>
+        </select>
+      </label>
+      <label>Discount
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="best">Best deal first</option>
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest saving ($)</option>
+          <option value="price-low">Lowest price</option>
+          <option value="price-high">Highest price</option>
+        </select>
+      </label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </section>
+
+  <main>
+    <div class="grid" id="deals"></div>
+    <p class="empty" id="empty" hidden>No deals match that search. Try a different word, or clear the filters.</p>
+  </main>
+
+  <section class="how">
+    <h2>How we check a deal</h2>
+    <ul class="verdicts">
+      <li><span class="badge badge-new-low">New low</span> The lowest price we have seen for this item, or the deepest cut in its category. A real Black Friday price — not a markup with a sticker on it.</li>
+      <li><span class="badge badge-strong">Strong deal</span> A genuine saving on a current model. Worth buying now if you want it.</li>
+      <li><span class="badge badge-okay">Okay deal</span> A real discount, but a small one for Black Friday. Buy it if you need it today, not because the sale ends.</li>
+    </ul>
+    <p>Every “usual” price is the store's own regular, comparable or list price for the same item — not a price we invented. Where the same product is cheaper somewhere else, the card says so. Prices move fast on Black Friday weekend: the store page is the final word, and each card links straight to it.</p>
+  </section>
+
+  <footer>
+    <p>Black Friday Deal Check — 28 deals, checked on the store pages on 28 November 2026. Prices and stock can change without notice; always confirm on the store page before you buy. This site loads nothing from the network: it works offline, on desktop and on a phone.</p>
+  </footer>
+</body>
+</html>
